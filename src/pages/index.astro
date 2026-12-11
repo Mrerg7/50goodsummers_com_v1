@@ -34,7 +34,7 @@ const movieStructuredData = {
   <nav class="fixed top-0 left-0 right-0 z-50 bg-[#0a0a0a]/95 backdrop-blur-lg border-b border-white/10">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
       <div class="flex items-center gap-x-3">
-        <div class="w-9 h-9 rounded-full bg-gradient-to-br from-[#d4af37] to-[#b8972e] flex items-center justify-center">
+        <div class="w-9 h-9 rounded-full bg-linear-to-br from-[#d4af37] to-[#b8972e] flex items-center justify-center">
           <span class="text-[#0a0a0a] font-bold text-xl tracking-tighter">50</span>
         </div>
         <div>
@@ -66,7 +66,7 @@ const movieStructuredData = {
   </nav>
 
   <!-- HERO -->
-  <section class="relative min-h-[100dvh] flex items-center justify-center overflow-hidden film-grain">
+  <section class="relative min-h-dvh flex items-center justify-center overflow-hidden film-grain">
     <div class="absolute inset-0 z-0">
       <img
         src={heroImage}
@@ -75,8 +75,8 @@ const movieStructuredData = {
         fetchpriority="high"
         decoding="async"
       />
-      <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/60 to-black/90"></div>
-      <div class="absolute inset-0 bg-[radial-gradient(#d4af37_0.8px,transparent_1px)] bg-[length:4px_4px] opacity-10"></div>
+      <div class="absolute inset-0 bg-linear-to-b from-black/80 via-black/60 to-black/90"></div>
+      <div class="absolute inset-0 bg-[radial-gradient(#d4af37_0.8px,transparent_1px)] bg-size-[4px_4px] opacity-10"></div>
     </div>
 
     <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
@@ -113,7 +113,7 @@ const movieStructuredData = {
 
     <div class="absolute bottom-12 left-1/2 -translate-x-1/2 flex flex-col items-center gap-y-1 text-xs tracking-[3px] text-white/50">
       <span>SCROLL TO BEGIN</span>
-      <div class="scroll-indicator w-px h-8 bg-gradient-to-b from-transparent via-white/60 to-transparent"></div>
+      <div class="scroll-indicator w-px h-8 bg-linear-to-b from-transparent via-white/60 to-transparent"></div>
     </div>
   </section>
 
@@ -123,7 +123,7 @@ const movieStructuredData = {
       <div class="md:col-span-5 mb-12 md:mb-0">
         <div class="sticky top-24">
           <div class="uppercase tracking-[3px] text-xs text-[#d4af37] mb-3">CHAPTER I</div>
-          <h2 class="text-6xl md:text-7xl leading-none tracking-tighter font-bold mb-8">THE<br>PREMISE</h2>
+          <h2 class="text-6xl md:text-7xl/none leading-none tracking-tighter font-bold mb-8">THE<br>PREMISE</h2>
           <div class="gold-line w-20 mb-8"></div>
           <p class="text-xl text-[#c9b89a] leading-tight">
             Life grants us a finite number of perfect summers.<br>
@@ -156,7 +156,7 @@ const movieStructuredData = {
 
   <!-- PREMISE ATMOSPHERE IMAGE -->
   <div class="max-w-5xl mx-auto px-6 pb-20">
-    <div class="relative overflow-hidden rounded-3xl aspect-[21/9] border border-white/10">
+    <div class="relative overflow-hidden rounded-3xl aspect-21/9 border border-white/10">
       <img
         src={streetImage}
         alt="Sun-drenched street scene — a blurred figure shields their eyes from the light, graffiti wall behind"
@@ -164,10 +164,10 @@ const movieStructuredData = {
         loading="lazy"
         decoding="async"
       />
-      <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-transparent to-black/70"></div>
+      <div class="absolute inset-0 bg-linear-to-r from-black/70 via-transparent to-black/70"></div>
       <div class="absolute inset-0 flex items-center justify-center">
         <blockquote class="text-center max-w-xl px-6">
-          <p class="text-2xl md:text-3xl font-light italic text-white/90 leading-snug">
+          <p class="text-2xl md:text-3xl/9 font-light italic text-white/90 leading-snug">
             "Some summers burn so bright<br>they illuminate every one that follows."
           </p>
         </blockquote>
@@ -185,7 +185,7 @@ const movieStructuredData = {
     </div>
 
     <div class="max-w-3xl mx-auto text-center mb-16">
-      <p class="text-2xl md:text-3xl leading-tight text-[#d1c7b0] font-light tracking-tight">
+      <p class="text-2xl md:text-3xl/9 leading-tight text-[#d1c7b0] font-light tracking-tight">
         A man in his late forties receives a devastating medical prognosis.
         With perhaps a decade of summers remaining, he embarks on a final,
         desperate pilgrimage to reclaim the ones he let slip away —
@@ -201,7 +201,7 @@ const movieStructuredData = {
         </p>
       </div>
 
-      <div class="relative overflow-hidden rounded-3xl aspect-[16/10] border border-white/10">
+      <div class="relative overflow-hidden rounded-3xl aspect-16/10 border border-white/10">
         <img
           src={streetImage}
           alt="Kodak 5247 film — bleached daylight, motion blur, youth shielding eyes from the sun"
@@ -209,7 +209,7 @@ const movieStructuredData = {
           loading="lazy"
           decoding="async"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent"></div>
+        <div class="absolute inset-0 bg-linear-to-t from-black/90 via-black/60 to-transparent"></div>
         <div class="absolute bottom-0 left-0 p-10">
           <div class="text-xs tracking-[2px] text-[#d4af37]">ORIGINAL SCREENPLAY</div>
           <div class="text-3xl font-semibold tracking-tight mt-1">118 PAGES</div>
@@ -241,7 +241,7 @@ const movieStructuredData = {
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div class="group relative overflow-hidden rounded-2xl aspect-video border border-white/10">
           <img src={desertImage} alt="Vast golden desert dunes at sunset — the primary visual motif of 50 Good Summers" class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-700" loading="lazy" decoding="async" />
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 p-6">
+          <div class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/90 p-6">
             <div class="text-sm font-medium">THE DESERT</div>
             <div class="text-xs text-white/60">Time made visible</div>
           </div>
@@ -249,7 +249,7 @@ const movieStructuredData = {
 
         <div class="group relative overflow-hidden rounded-2xl aspect-video border border-white/10">
           <img src={streetImage} alt="Kodak 5247 — bleached summer light, a blurred figure on a sun-baked street" class="w-full h-full object-cover object-top transition-transform group-hover:scale-105 duration-700" loading="lazy" decoding="async" />
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 p-6">
+          <div class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/90 p-6">
             <div class="text-sm font-medium">THE GOOD SUMMERS</div>
             <div class="text-xs text-white/60">Light we carry forward</div>
           </div>
@@ -257,7 +257,7 @@ const movieStructuredData = {
 
         <div class="group relative overflow-hidden rounded-2xl aspect-video border border-white/10">
           <img src={heroImage} alt="Kodak 400 — rainy night, neon liquor store, vintage Chevy, lone figure walking" class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-700" loading="lazy" decoding="async" />
-          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 p-6">
+          <div class="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/90 p-6">
             <div class="text-sm font-medium">35MM + ANAMORPHIC</div>
             <div class="text-xs text-white/60">Organic imperfection</div>
           </div>
@@ -297,35 +297,35 @@ const movieStructuredData = {
               <div class="w-9 h-px bg-[#d4af37]"></div>
               <span class="font-medium">Concept &amp; Logline</span>
             </div>
-            <span class="text-xs px-3 py-1 rounded bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
+            <span class="text-xs px-3 py-1 rounded-sm bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
           </div>
           <div class="flex justify-between items-center py-6 border-b border-white/10">
             <div class="flex items-center gap-x-4">
               <div class="w-9 h-px bg-[#d4af37]"></div>
               <span class="font-medium">First Draft</span>
             </div>
-            <span class="text-xs px-3 py-1 rounded bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
+            <span class="text-xs px-3 py-1 rounded-sm bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
           </div>
           <div class="flex justify-between items-center py-6 border-b border-white/10">
             <div class="flex items-center gap-x-4">
               <div class="w-9 h-px bg-[#d4af37]"></div>
               <span class="font-medium">Second Draft (Director's Cut)</span>
             </div>
-            <span class="text-xs px-3 py-1 rounded bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
+            <span class="text-xs px-3 py-1 rounded-sm bg-emerald-950 text-emerald-400 tracking-widest">COMPLETE</span>
           </div>
           <div class="flex justify-between items-center py-6 border-b border-white/10">
             <div class="flex items-center gap-x-4">
               <div class="w-9 h-px bg-[#d4af37]"></div>
               <span class="font-medium">Third Draft — Current</span>
             </div>
-            <span class="text-xs px-3 py-1 rounded bg-amber-950 text-amber-400 tracking-widest">IN PROGRESS</span>
+            <span class="text-xs px-3 py-1 rounded-sm bg-amber-950 text-amber-400 tracking-widest">IN PROGRESS</span>
           </div>
           <div class="flex justify-between items-center py-6 border-b border-white/10 opacity-60">
             <div class="flex items-center gap-x-4">
               <div class="w-9 h-px bg-white/30"></div>
               <span class="font-medium">Producer / Director Attachments</span>
             </div>
-            <span class="text-xs px-3 py-1 rounded bg-white/10 text-white/50 tracking-widest">Q3 2026</span>
+            <span class="text-xs px-3 py-1 rounded-sm bg-white/10 text-white/50 tracking-widest">Q3 2026</span>
           </div>
         </div>
 
@@ -338,7 +338,7 @@ const movieStructuredData = {
         </div>
 
         <!-- Development atmosphere image -->
-        <div class="mt-10 relative overflow-hidden rounded-2xl aspect-[16/7] border border-white/10">
+        <div class="mt-10 relative overflow-hidden rounded-2xl aspect-16/7 border border-white/10">
           <img
             src={heroImage}
             alt="Kodak 400 — rainy night neon, the atmosphere of a life at a crossroads"
@@ -346,7 +346,7 @@ const movieStructuredData = {
             loading="lazy"
             decoding="async"
           />
-          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+          <div class="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent"></div>
           <div class="absolute bottom-0 left-0 p-6">
             <div class="text-[10px] tracking-[3px] text-[#d4af37]/80">THIRD DRAFT — 2026</div>
           </div>
@@ -385,7 +385,7 @@ const movieStructuredData = {
       </p>
 
       <!-- Acquire atmosphere -->
-      <div class="relative overflow-hidden rounded-3xl aspect-[21/9] mb-10 border border-white/10">
+      <div class="relative overflow-hidden rounded-3xl aspect-21/9 mb-10 border border-white/10">
         <img
           src={acquireImage}
           alt="Sun setting over the American Southwest — the final act of a day, like the final summers of a life"
@@ -393,7 +393,7 @@ const movieStructuredData = {
           loading="lazy"
           decoding="async"
         />
-        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent"></div>
+        <div class="absolute inset-0 bg-linear-to-t from-black/90 via-black/50 to-transparent"></div>
         <div class="absolute inset-0 flex items-end justify-center pb-8">
           <p class="text-sm tracking-[3px] text-[#d4af37]/80">THE SUN SETS — BUT THE STORY ENDURES</p>
         </div>
@@ -425,7 +425,7 @@ const movieStructuredData = {
     <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-y-12">
       <div>
         <div class="flex items-center gap-x-3 mb-6">
-          <div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#d4af37] to-[#b8972e] flex items-center justify-center">
+          <div class="w-8 h-8 rounded-full bg-linear-to-br from-[#d4af37] to-[#b8972e] flex items-center justify-center">
             <span class="text-[#0a0a0a] text-lg font-bold tracking-tighter">50</span>
           </div>
           <span class="font-semibold tracking-[2px]">50 GOOD SUMMERS</span>
@@ -477,7 +477,7 @@ const movieStructuredData = {
   if (mobileBtn) {
     mobileBtn.addEventListener('click', () => {
       const nav = document.querySelector('nav');
-      if (nav) nav.classList.toggle('!bg-black');
+      if (nav) nav.classList.toggle('bg-black!');
     });
   }
 
@@ -487,7 +487,7 @@ const movieStructuredData = {
       dot.addEventListener('mouseenter', () => {
         summers.forEach((d, i) => {
           if (i <= index) {
-            d.classList.add('!bg-[#d4af37]', '!border-[#d4af37]');
+            d.classList.add('bg-[#d4af37]!', 'border-[#d4af37]!');
             d.classList.remove('border-white/20');
           }
         });
@@ -498,7 +498,7 @@ const movieStructuredData = {
             d.classList.add('bg-[#d4af37]', 'border-[#d4af37]');
             d.classList.remove('border-white/20');
           } else {
-            d.classList.remove('!bg-[#d4af37]', '!border-[#d4af37]');
+            d.classList.remove('bg-[#d4af37]!', 'border-[#d4af37]!');
             d.classList.add('border-white/20');
           }
         });
